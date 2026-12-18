@@ -42,7 +42,7 @@ Além de automações avançadas e scripts de sistema, atuo fortemente na **loca
 
 | Projeto | Descrição | Status | Repositório |
 | :--- | :--- | :---: | :---: |
-| **Google Antigravity Desktop** | Tradução e localização completa do Google Antigravity para Português do Brasil. | Concluído | [Acessar](https://github.com/Emertels/Antigravity-Traducao-PTBR) |
+| **Antigravity** | Tradução e localização completa do Antigravity para Português do Brasil. | Concluído | [Acessar](https://github.com/Emertels/Antigravity-Traducao-PTBR) |
 | **Cursor AI** | Localização completa da IDE, Composer, chat do agente e menus em PT-BR. | Concluído | [Acessar](https://github.com/Emertels/Cursor-Traducao-PTBR) |
 | **Devin AI Desktop** | Tradução cirúrgica do ambiente desktop do Devin AI para Português do Brasil. | Concluído | [Acessar](https://github.com/Emertels/Devin-Traducao-PTBR) |
 | **ZCode Desktop** | Tradução completa com menu de bandeja, persistência e skills nativas em PT-BR. | Concluído | [Acessar](https://github.com/Emertels/ZCode-Traducao-PTBR) |
