@@ -27,7 +27,7 @@ Além de automações avançadas e scripts de sistema, atuo fortemente na **loca
 
 | Projeto | Descrição | Tecnologia | Repositório |
 | :--- | :--- | :---: | :---: |
-| **ICSee Desktop Viewer** | Aplicativo desktop moderno e portátil para visualização e controle de câmeras ICSee e ONVIF no Windows. | Python / PyQt6 | [Acessar](https://github.com/Emertels/ICSee-Desktop-Viewer) |
+| **ICYoosee Viewer** | Aplicativo desktop moderno, ultraleve e portátil para visualização, gravação e controle de câmeras ICSee / Xiongmai (lente dupla) e ONVIF no Windows. | Python / PyQt6 | [Acessar](https://github.com/Emertels/ICYoosee-Viewer) |
 | **Xbox 360 Calibration Tool** | Ferramenta profissional para calibração avançada de controles Xbox 360 e compatíveis no Windows. | Python / CustomTkinter | [Acessar](https://github.com/Emertels/Xbox-360-Controller-Calibration-Tool) |
 | **PSBBN Translator** | Suíte corporativa de tradução e localização automatizada para o PSBBN Definitive Project (PS2) em 40 idiomas. | Python / XML | [Acessar](https://github.com/Emertels/PSBBN-Translator) |
 | **Suíte de Emuladores** | Suíte inteligente em PowerShell para download e atualização autônoma de 56 emuladores de jogos e frontends no Windows. | PowerShell | [Acessar](https://github.com/Emertels/Suite-Emuladores) |
@@ -35,6 +35,15 @@ Além de automações avançadas e scripts de sistema, atuo fortemente na **loca
 | **Microsoft-Photos-Fix** | Solução avançada PowerShell e C# para corrigir rota de inicialização rápida e papéis de parede no app Fotos do Windows. | PowerShell / C# | [Acessar](https://github.com/Emertels/Microsoft-Photos-Fix) |
 | **Roccat-Syn-Pro-Air-Fix** | Suíte definitiva de estabilização de áudio, watchdog e blindagem contra perdas de sinal para o headset ROCCAT Syn Pro Air. | PowerShell | [Acessar](https://github.com/Emertels/Roccat-Syn-Pro-Air-Fix) |
 | **Portal Web Multilíngue** | Portal oficial interativo e multilíngue com suporte nativo a 10 idiomas reunindo todas as ferramentas e canais. | HTML / CSS / JS | [Acessar](https://github.com/Emertels/emertels.github.io) |
+| **AmbientTime** | Live Wallpaper leve e unificado para Android 14+ e Android TV em 10 idiomas, baseado no AmbientTime Wallpaper da Sony Ericsson. | Android / Smali | [Acessar](https://github.com/Emertels/AmbientTime) |
+| **FileFlow** | Transferência direta de arquivos de alta velocidade na rede local entre Celulares Android, Tablets, Android TV e Google TV. | Kotlin / Jetpack Compose | [Acessar](https://github.com/Emertels/FileFlow) |
+| **A4Tech G10-810FL Remapper** | Utilitário leve, portátil e nativo para substituir o software legado do mouse sem fio A4Tech G10-810FL (VID_09DA&PID_054F) no Windows 10/11. | C# | [Acessar](https://github.com/Emertels/A4Tech-G10-810FL-Remapper) |
+| **StudioVox** | Estúdio multilíngue (10 idiomas) de Texto para Áudio (5 motores TTS), Direção multi-vozes, extração de vídeo e transcrição com pontuação neural (Google NMT). | Python | [Acessar](https://github.com/Emertels/Studio-Vox) |
+| **Firefox Old Theme** | Gerenciador PowerShell bilíngue (PT/EN) para instalar, atualizar ou remover o tema clássico Proton Anti-Nova no Firefox 157+ no Windows. | PowerShell | [Acessar](https://github.com/Emertels/Firefox-Old-Theme) |
+| **Total-Apps** | Gerenciador de aplicativos leve, multilíngue (11 idiomas) e otimizado para Android TV, Google TV e TV Boxes. | Java | [Acessar](https://github.com/Emertels/Total-Apps) |
+| **Nocturne Dock** | Dock portátil para Windows com atalhos fixados, personalização visual e múltiplos docks independentes. | C# / WPF | [Acessar](https://github.com/Emertels/NocturneDock) |
+| **ASUS Network Monitor** | Monitor de rede e diagnóstico térmico em tempo real para roteadores ASUS (RT-AC, RT-AX, ROG, TUF, AiMesh) no Windows (PC) e Android (APK). | Python / PyQt6 | [Acessar](https://github.com/Emertels/ASUS-Network-Monitor) |
+| **OoT3D — Remover Barras Pretas** | Cheat original para remover barras pretas ao mirar e usar itens em Ocarina of Time 3D. Testado pelo autor no Citra Canary e Azahar Plus. | Cheat / 3DS | [Acessar](https://github.com/Emertels/OoT3D-Remove-Black-Bars-Cheat) |
 
 ---
 
@@ -51,16 +60,6 @@ Além de automações avançadas e scripts de sistema, atuo fortemente na **loca
 | **Silent Hill 4: The Room** | Tradução canônica e completa para PC (GOG) em português brasileiro. | Concluído | [Acessar](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR) |
 | **Silent Hill: Homecoming (Camera Fix)** | Correção de sensibilidade independente e suporte nativo a controles. | Concluído | [Acessar](https://github.com/Emertels/Silent-Hill-5-Camera-Fix) |
 | **GPU Tweak III** | Tradução e localização em português brasileiro para ASUS GPU Tweak III. | Concluído | [Acessar](https://github.com/Emertels/GPU-Tweak-III-Traducao-PTBR) |
-| **[AmbientTime](https://github.com/Emertels/AmbientTime)** | Live Wallpaper leve e unificado para Android 14+ e Android TV em 10 idiomas, baseado no AmbientTime Wallpaper da Sony Ericsson. |
-| **[FileFlow](https://github.com/Emertels/FileFlow)** | Transferência direta de arquivos de alta velocidade na rede local entre Celulares Android, Tablets, Android TV e Google TV. |
-| **[A4Tech-G10-810FL-Remapper](https://github.com/Emertels/A4Tech-G10-810FL-Remapper)** | Utilitário leve, portátil e nativo para substituir o software legado do mouse sem fio A4Tech G10-810FL (VID_09DA&PID_054F) no Windows 10/11. |
-| **[Studio-Vox](https://github.com/Emertels/Studio-Vox)** | Estúdio multilíngue (10 idiomas) de Texto para Áudio (5 motores TTS), Direção multi-vozes, extração de vídeo e transcrição com pontuação neural (Google NMT). |
-| **[Firefox-Old-Theme](https://github.com/Emertels/Firefox-Old-Theme)** | Gerenciador PowerShell bilíngue (PT/EN) para instalar, atualizar ou remover o tema clássico Proton Anti-Nova no Firefox 157+ no Windows. |
-| **[Total-Apps](https://github.com/Emertels/Total-Apps)** | Gerenciador de aplicativos leve, multilíngue (11 idiomas) e otimizado para Android TV, Google TV e TV Boxes. |
-| **[NocturneDock](https://github.com/Emertels/NocturneDock)** | Dock portátil para Windows com atalhos fixados, personalização visual e múltiplos docks independentes. |
-| **[ASUS-Network-Monitor](https://github.com/Emertels/ASUS-Network-Monitor)** | Monitor de rede e diagnóstico térmico em tempo real para roteadores ASUS (RT-AC, RT-AX, ROG, TUF, AiMesh) no Windows (PC) e Android (APK). |
-| **[ICYoosee-Viewer](https://github.com/Emertels/ICYoosee-Viewer)** | Aplicativo desktop moderno, ultraleve e portátil para visualização, gravação e controle de câmeras ICSee / Xiongmai (lente dupla) e ONVIF no Windows. |
-| **[OoT3D-Remove-Black-Bars-Cheat](https://github.com/Emertels/OoT3D-Remove-Black-Bars-Cheat)** | Cheat original para remover barras pretas ao mirar e usar itens em Ocarina of Time 3D. Testado pelo autor no Citra Canary e Azahar Plus. |
 
 ---
 
